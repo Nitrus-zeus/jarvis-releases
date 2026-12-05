@@ -38,8 +38,12 @@ Na página que abrir, clique em **`Jarvis-Setup-x.y.z.exe`** (em "Assets").
 - Abre programas, pastas e sites.
 - Toca música no Spotify e controla mídia e volume.
 - Diagnóstico do PC (o que está pesando, espaço, erros) e programas que abrem com o Windows.
-- Painéis de clima, sistema, temperaturas e internet.
-- Gravação de tela e uma "gaveta" para guardar arquivos à mão.
+- Otimizar o PC em níveis (básica, completa, máxima), com relatório de antes e depois e botão de desfazer:
+  limpeza, liberar memória, plano de energia no máximo só na tomada, drivers recentes pelo Windows Update e
+  componentes da Microsoft (Visual C++, .NET, DirectX). Tudo só depois do seu "sim".
+- Painéis de clima, sistema, temperaturas, internet e tarefas, com tamanho da letra ajustável.
+- Gravação de tela e uma "gaveta" para guardar arquivos à mão; link do YouTube copiado vira um botão para baixar o vídeo.
+- Visual: entalho preto ou branco, colado no topo, solto como ilha ou escondido no canto da tela.
 
 **Mensagens**
 - WhatsApp e e-mail, **sempre mostrando o destinatário e o texto e esperando o seu "sim"** antes de enviar.
